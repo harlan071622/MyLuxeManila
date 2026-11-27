@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Product placeholder</title>
+  <desc id="desc">A minimal placeholder image for a sunglass product.</desc>
+  <rect width="1200" height="900" fill="#e8e2d6"/>
+  <circle cx="890" cy="170" r="210" fill="#d8ff5a" opacity=".75"/>
+  <path d="M300 430c70-88 177-106 260-20l35 36 35-36c83-86 190-68 260 20l-48 66c-40-54-93-78-145-24l-71 74-71-74c-52-54-105-30-145 24z" fill="#121721"/>
+  <rect x="542" y="443" width="116" height="22" rx="11" fill="#121721"/>
+  <text x="70" y="790" fill="#121721" font-family="monospace" font-size="28" letter-spacing="5">LENSROOM / OBJECT</text>
+</svg>
